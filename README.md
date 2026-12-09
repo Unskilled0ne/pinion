@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `pinion` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # pinion
 
 **JWT verification done right — verify the signature, pin the algorithm — proven both ways in CI.**
